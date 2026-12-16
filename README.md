@@ -47,7 +47,19 @@ Then ask, for example:
 /online-boutique How does a pull request get its own preview environment?
 ```
 
-The assistant answers from the knowledge base and cites the pages and source lines it used. Other AI tools that read `.claude/skills/` (e.g. Cursor) can use it too, though so far it has only been tested in Claude Code.
+The assistant answers from the knowledge base and cites the pages and source lines it used.
+
+### Other AI tools
+
+The assistant is a standard `SKILL.md` skill, and nothing in it is specific to one tool. `.claude/skills/` is where Claude Code and Cursor find it. For another tool, copy the folder into that tool's skills folder; the paths inside work unchanged:
+
+| Tool | Command |
+|---|---|
+| GitHub Copilot | `mkdir -p .github/skills && cp -r .claude/skills/online-boutique .github/skills/` |
+| OpenAI Codex | `mkdir -p .agents/skills && cp -r .claude/skills/online-boutique .agents/skills/` |
+| Gemini CLI | `mkdir -p .gemini/skills && cp -r .claude/skills/online-boutique .gemini/skills/` |
+
+So far it has only been tested in Claude Code. If you try it in another tool, please [tell us how it went](https://github.com/bigbang-kb/bigbang/discussions).
 
 ## What's in the repo
 

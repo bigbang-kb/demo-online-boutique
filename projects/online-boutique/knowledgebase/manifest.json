@@ -1,0 +1,618 @@
+{
+  "bigbang": 1,
+  "project": {
+    "name": "Online Boutique",
+    "slug": "online-boutique",
+    "description": "A demo online shop built from 12 microservices in Go, C#, Node.js, Python and Java that talk over gRPC, deployed to Kubernetes (GKE) with Helm, Kustomize, Istio and Terraform."
+  },
+  "generated": "2026-12-14T14:46:31Z",
+  "depth": "standard",
+  "pages": [
+    {
+      "path": "apis/shop-grpc.md",
+      "title": "Shop gRPC API",
+      "summary": "The internal gRPC contract in protos/demo.proto (package hipstershop): 9 services, their operations, owners, callers and main message types.",
+      "kind": "api",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:66ddca9286f52e4ba709551a684db551fd82a18f3e3205211b3d28cea44aaa6d"
+    },
+    {
+      "path": "apis/storefront-web.md",
+      "title": "Storefront web API",
+      "summary": "The public HTTP surface served by the frontend: page routes, form posts (cart, checkout, currency), the assistant proxy and the health check.",
+      "kind": "api",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:086a4dd7d1a60bc22c749bbf8f95d47acf42d4271f26a9f07c31e102faf300b8"
+    },
+    {
+      "path": "architecture.md",
+      "title": "Architecture",
+      "summary": "12 services in 5 languages that talk gRPC behind one public Go web front end; covers the call graph, the checkout and browse flows, and how it is deployed.",
+      "kind": "architecture",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:63b5d3a2b3c802ba9aec4469fc6feb1052c6f1ad1a2b9c1ea21cc28e7a25fabf"
+    },
+    {
+      "path": "build-and-deploy.md",
+      "title": "Build and deploy",
+      "summary": "GitHub Actions CI (unit tests, per-PR preview deploys on GKE, manifest validation), Skaffold builds, the manual release workflow, image registry and how a release reaches production.",
+      "kind": "build",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:a92d2379e15f4ae895a2963cf79e7b78b38fdde6300ae425f7eb09aae98adefe"
+    },
+    {
+      "path": "changelog.md",
+      "title": "Changelog",
+      "summary": "What changed in Online Boutique, run by run, newest first; written by bigbang and /gravity.",
+      "kind": "changelog",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:d4421dd44a8f4febe12cb2c69472d0d6f34d9c8b3324177162c32a0643ef7a32"
+    },
+    {
+      "path": "components/adservice.md",
+      "title": "adservice",
+      "summary": "Java gRPC service that returns text ads for given category keywords from a hard-coded list of 7 ads, or 2 random ads when nothing matches.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:d987ba7372ec862cebeab5dd35fe76fec275844e4e7f14c243b6f4c8de62d255",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/adservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/adservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:kubernetes-manifests/adservice.yaml#L71-L83 (ClusterIP)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/cartservice.md",
+      "title": "cartservice",
+      "summary": "C# (.NET 10) gRPC service that stores each visitor's cart; the store is picked by config: in-cluster Redis by default, or Spanner, AlloyDB or memory.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:3684731476cf43949aa62ae70cedaaac8bc968ffec8efba6764d77035fe9dc61",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/cartservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/cartservice.yaml"
+          },
+          {
+            "source": "microservices-demo",
+            "as": "database",
+            "path": "kubernetes-manifests/cartservice.yaml#L90-L156 (redis-cart)"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:kubernetes-manifests/cartservice.yaml#L70-L82 (ClusterIP)",
+          "microservices-demo:src/cartservice/src/Startup.cs#L29-L56 (cart store selection)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/checkoutservice.md",
+      "title": "checkoutservice",
+      "summary": "Go gRPC service that places an order: reads the cart, prices items, gets a shipping quote, charges the card, ships, empties the cart and sends the confirmation.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:bb9bfac11a9f3d8a44b7dd340eef512196be7feff34a23c96cb433ba3db5aac4",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/checkoutservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/checkoutservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:kubernetes-manifests/checkoutservice.yaml#L78-L90 (ClusterIP)",
+          "microservices-demo:src/frontend/handlers.go#L354-L370 (only caller: frontend)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/currencyservice.md",
+      "title": "currencyservice",
+      "summary": "Node.js gRPC service that lists supported currencies and converts money between them via EUR, using a bundled table of exchange rates.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:a17d8ce89838db1099cf4add8451aa771160c9be6671096d7729f5a27dc07885",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/currencyservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/currencyservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:src/currencyservice/server.js#L182-L192 (gRPC server)",
+          "ClusterIP Service"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/emailservice.md",
+      "title": "emailservice",
+      "summary": "Python gRPC mock email service: accepts order-confirmation requests and only logs them; real sending is not implemented.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:534a05742b2bbe88fa96dcfe30db9b019738bfcfcff02529afe32c6cbab911bc",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/emailservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/emailservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:kubernetes-manifests/emailservice.yaml#L82-L83 (ClusterIP 5000 -> 8080)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/frontend.md",
+      "title": "frontend",
+      "summary": "Go web server that renders the shop's HTML pages, gives each visitor an anonymous session cookie, and calls the other services over gRPC; the only public entry point.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:6559c0441b0fb704a15670be8edc3e73212f17f699e31b615181a1e962fa8537",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/frontend",
+        "role": "frontend",
+        "exposure": "external",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/frontend.yaml"
+          },
+          {
+            "source": "microservices-demo",
+            "as": "gateway-config",
+            "path": "kustomize/components/service-mesh-istio"
+          },
+          {
+            "source": "microservices-demo",
+            "as": "gateway-config",
+            "path": ".github/release-cluster"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "local (inferred)",
+            "where": "local cluster via skaffold"
+          },
+          {
+            "env": "pr-preview (inferred)",
+            "where": "prs-gke-cluster, namespace pr<N>"
+          },
+          {
+            "env": "production (inferred)",
+            "where": "online-boutique-release, us-central1-c"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:kubernetes-manifests/frontend.yaml#L124-L136 (LoadBalancer frontend-external)",
+          "microservices-demo:src/frontend/main.go#L149-L163 (HTTP routes, HTML templates)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/loadgenerator.md",
+      "title": "loadgenerator",
+      "summary": "Python/Locust traffic generator that simulates 10 shoppers browsing, adding to cart and checking out against the frontend; not part of the product.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:f3789cd01a3cc97cd4741a3c923957a7c46f0662efb5362dff0e125e41f4d92b",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/loadgenerator",
+        "role": "other",
+        "exposure": "none",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/loadgenerator.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "local, pr-preview (inferred)",
+            "where": "with the default manifests"
+          },
+          {
+            "env": "production (inferred)",
+            "where": "deleted after deploy"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:README.md#L37 (imitates user shopping flows)",
+          "microservices-demo:docs/releasing/README.md#L90-L95 (removed in production)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/paymentservice.md",
+      "title": "paymentservice",
+      "summary": "Node.js gRPC mock payment service: validates a card (VISA or MasterCard, not expired) and returns a random transaction id; no money moves.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:59d7941b4d65f5131617ed74b8bc57e484b01e4152b9d15e4f77f8c630e0903a",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/paymentservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/paymentservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:src/checkoutservice/main.go#L369-L377 (only caller: checkoutservice)",
+          "ClusterIP Service"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/productcatalogservice.md",
+      "title": "productcatalogservice",
+      "summary": "Go gRPC service that lists, gets and searches the 9 products, read from products.json or optionally AlloyDB; has demo switches for extra latency.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:2c1c211ccab39a82b02abfd8d824892be1429d49bc6aa14e9645966ab4b74a42",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/productcatalogservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/productcatalogservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:protos/demo.proto#L71-L75 (gRPC service)",
+          "ClusterIP Service in kubernetes-manifests/productcatalogservice.yaml"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/recommendationservice.md",
+      "title": "recommendationservice",
+      "summary": "Python gRPC service that returns up to 5 random products the shopper isn't already looking at, using the product catalogue.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:a387ffa573ec5063eb0285de1df2dbdd8938c9bd860d0e33e2473c305da44445",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/recommendationservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/recommendationservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:protos/demo.proto#L56-L58 (gRPC service)",
+          "ClusterIP Service"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/shippingservice.md",
+      "title": "shippingservice",
+      "summary": "Go gRPC mock shipping service: quotes a flat $8.99 for any non-empty cart and returns a generated tracking id for ShipOrder.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:95c0ad4f9591b1c1df89efa2955ddfbd3e3a9bf4bc760671f959cf200c138c66",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/shippingservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kubernetes-manifests/shippingservice.yaml"
+          }
+        ],
+        "deployed": [
+          {
+            "env": "all (inferred)",
+            "where": "same namespace as frontend"
+          }
+        ],
+        "evidence": [
+          "microservices-demo:protos/demo.proto#L107-L110 (gRPC service)",
+          "ClusterIP Service"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "components/shoppingassistantservice.md",
+      "title": "shoppingassistantservice",
+      "summary": "Optional Python/Flask AI assistant: takes a room photo and a request, asks Gemini to describe the room, finds matching products by vector search in AlloyDB, and answers with suggestions.",
+      "kind": "component",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:da35f8b1542282cf8657878f471592a281747b9e3a03c7d9c152a97bfe5103cf",
+      "component": {
+        "source": "microservices-demo",
+        "path": "src/shoppingassistantservice",
+        "role": "service",
+        "exposure": "internal",
+        "related": [
+          {
+            "source": "microservices-demo",
+            "as": "deployment",
+            "path": "kustomize/components/shopping-assistant"
+          }
+        ],
+        "deployed": [],
+        "evidence": [
+          "microservices-demo:kustomize/components/shopping-assistant/shoppingassistantservice.yaml#L76-L88 (ClusterIP, only in optional component)",
+          "microservices-demo:src/frontend/handlers.go#L451-L497 (proxied by frontend /bot)"
+        ],
+        "corrected_by": null
+      }
+    },
+    {
+      "path": "data/cart-store.md",
+      "title": "Cart store",
+      "summary": "Where shopping carts are kept: in-cluster Redis (redis-cart) by default, or Memorystore, Spanner (CartItems table) or AlloyDB; owned by cartservice. No migrations in the repo.",
+      "kind": "data",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:0076b5eb8e51b12219c3fdf2dc0a1f57ac0e35705de76ceadb777c27dc3c45d1"
+    },
+    {
+      "path": "decisions.md",
+      "title": "Decisions",
+      "summary": "No ADRs in the repo; the recorded decisions that shape it are the project purpose, the three product requirements and the opt-in Kustomize component model.",
+      "kind": "decisions",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:19901781bd84b6861f6d02f5cf4b254d35cea57d5289efa1949d239a3cfc4f85"
+    },
+    {
+      "path": "development.md",
+      "title": "Development",
+      "summary": "How to build and run Online Boutique locally or on GKE with Skaffold, run the tests, and the repo's rules for changes and for adding a new microservice.",
+      "kind": "development",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:3293ec877c518f3412545daae870f28400477162d2ddddff248beb13ec8bec2f"
+    },
+    {
+      "path": "glossary.md",
+      "title": "Glossary",
+      "summary": "Project names (hipstershop, Cymbal Shops, redis-cart) and the technical terms used across the knowledge base, explained for non-engineers.",
+      "kind": "glossary",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:e539250b193b54e95a019902a5ca3c21dd2bfe73c4ec0054076f2fda448b6305"
+    },
+    {
+      "path": "index.md",
+      "title": "Online Boutique",
+      "summary": "Start here: what Online Boutique is (a 12-service demo web shop on Kubernetes) and a map of every page in this knowledge base.",
+      "kind": "index",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:7778273f7f3a4cb7c90693cd81c6ff7ebc3304bc6ec4de5a20c4190c30e696a9"
+    },
+    {
+      "path": "infrastructure.md",
+      "title": "Infrastructure",
+      "summary": "Runs on Kubernetes (GKE Autopilot in Google's setups): deployment inventory per environment, the four packaging options, 15 opt-in Kustomize deployment options, Terraform, networking and managed services.",
+      "kind": "infrastructure",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:fb12d8739fed168d579ec7964a726e82c952d21d86308623aa5fd7a38d98a8c4"
+    },
+    {
+      "path": "open-questions.md",
+      "title": "Open questions",
+      "summary": "What the sources don't answer or contradict: production database, service count, currency rates, broken doc links, security risks noticed, and missing ops material.",
+      "kind": "questions",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:42e051a5bdba45a4de3ccdfa135c52247f903b84bda70149e5b3782ff8024faa"
+    },
+    {
+      "path": "operations.md",
+      "title": "Operations",
+      "summary": "Structured JSON logs to stdout, optional OpenTelemetry tracing and Cloud Profiler, health checks, demo fault switches and the hourly PR cleanup job; no dashboards, alerts, SLOs or live systems defined.",
+      "kind": "operations",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:81771b39c2899aef4303e63ffe0569d2184edf02a034ece94bb1d01ead9a76c5"
+    },
+    {
+      "path": "overview.md",
+      "title": "Overview",
+      "summary": "What Online Boutique is: a demo web shop of 12 microservices on Kubernetes, who it is for, what it does and what it is built with.",
+      "kind": "overview",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:103c2f92b4ede31c474716fd747c3c34842d12bd0d1f72d2cd2b73dbe2dfe83e"
+    },
+    {
+      "path": "platforms.md",
+      "title": "Platforms",
+      "summary": "No shared sources are configured; lists the external platforms the shop depends on (Kubernetes, Google Cloud services, Gemini), which were not read.",
+      "kind": "platforms",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:d0dfe8ad99cef562debbd3d0919d1f4d54c5aba8acb7799e3f05bc52b3da3977"
+    },
+    {
+      "path": "security.md",
+      "title": "Security",
+      "summary": "No user accounts or API auth: anonymous session cookies, one public entry (frontend), plaintext gRPC inside the cluster unless Istio is used; pod hardening, optional network policies, production Cloud Armor; risks noticed in code.",
+      "kind": "security",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:ea1242b0f5df1eaaaa39d33a700531466f01092bef54b86e64ae6ca7782ca83b"
+    },
+    {
+      "path": "sources.md",
+      "title": "Sources",
+      "summary": "The one source read: the microservices-demo GitHub repo at commit d2e4dbd, 78 of 364 files, at standard depth.",
+      "kind": "sources",
+      "sources": [
+        "microservices-demo"
+      ],
+      "hash": "sha256:2c2db0af392e2ea201b263f70bc506471677fdad065579d38d4a7ae173490ed8"
+    }
+  ],
+  "sources": [
+    {
+      "id": "microservices-demo",
+      "section": "project",
+      "revision": "d2e4dbdd50def1eb3afd8a73e0900628fd95fa53",
+      "status": "read"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "bigbang": 1,
+  "status": "complete",
+  "started": "2026-12-14T14:30:46Z",
+  "finished": "2026-12-14T14:52:17Z",
+  "t0_hash": "sha256:78c27ad501b00ac483e842ce5e63c35eeae61a98a4bf9ec465f58ca33132ade3",
+  "extends": null,
+  "slug": "online-boutique",
+  "depth": "standard",
+  "completed_steps": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sources": {
+    "microservices-demo": {
+      "section": "project",
+      "kind": "git",
+      "from": "https://github.com/GoogleCloudPlatform/microservices-demo.git",
+      "revision": "d2e4dbdd50def1eb3afd8a73e0900628fd95fa53",
+      "cache": "git/github.com/GoogleCloudPlatform/microservices-demo@main",
+      "status": "read",
+      "files_read": 78
+    }
+  },
+  "install": {
+    "tool": "claude-code",
+    "path": "../../.claude/skills/online-boutique"
+  },
+  "history": [
+    {
+      "run": "bigbang",
+      "finished": "2026-12-14T14:52:17Z",
+      "summary": "Knowledge base created from 1 source.",
+      "pages": 29
+    }
+  ]
+}

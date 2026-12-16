@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/bigbang-kb/bigbang/main/skills/bigbang/t0.schema.json
+bigbang: 1
+project:
+  name: Online Boutique
+  description: >
+    A demo online shop built from 12 microservices in Go, C#, Node.js, Python
+    and Java that talk over gRPC, deployed to Kubernetes (GKE) with Helm,
+    Kustomize, Istio and Terraform.
+sources:
+  project:
+    microservices-demo: https://github.com/GoogleCloudPlatform/microservices-demo.git
+knowledgebase:
+  depth: standard
+  html: true

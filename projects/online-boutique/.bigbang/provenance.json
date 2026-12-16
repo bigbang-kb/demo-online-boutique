@@ -1,0 +1,1653 @@
+{
+  "apis/shop-grpc.md": [
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/grpc/health/v1/health.proto",
+      "hash": "sha256:e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/protos/Cart.proto",
+      "hash": "sha256:4063800d81cf560f9756cc16b66ec38b6b5f6f5898061ac34d714f573f7b9a42"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/proto/demo.proto",
+      "hash": "sha256:850feb8b21f5e40adc72d86f85f0c978f460e7d6e0735994ea3dff08228ea57a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/recommendationservice/recommendation_server.py",
+      "hash": "sha256:15c411c2430cc975f6baa55da197821c61eaa39769e07fdbc23e56f202a3448a"
+    }
+  ],
+  "apis/storefront-web.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/release-cluster/README.md",
+      "hash": "sha256:70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/custom-base-url/README.md",
+      "hash": "sha256:b2f46269ab140190c164f7d454419d2a7c23e913037f3aafafd0818041fc5201"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/frontend-gateway.yaml",
+      "hash": "sha256:e68361d8673d5fa69ace53fe5ec8fe06394b8ed556329d00c55474bca75b91df"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/kustomization.yaml",
+      "hash": "sha256:1d735cc45b557fe01e348aa583a19ed3af0f2caabcde09c8cd6ad1b9b2b0261a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/loadgenerator/locustfile.py",
+      "hash": "sha256:476beb8b4e8ab5fe46d511515cd915b27ef3c7e1d818d482c2301ac2813dd9f3"
+    }
+  ],
+  "architecture.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/adservice.yaml",
+      "hash": "sha256:0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/grpc/health/v1/health.proto",
+      "hash": "sha256:e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/genproto.sh",
+      "hash": "sha256:167aeb0ea7f5abffeeed2f202d6065c8689e20a3454285e18ddfc19b6c88c5c7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/charge.js",
+      "hash": "sha256:c6b075b07c784844d7c95a7f29a2055aeb6266eac05643ebe8432a4387258bf4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/genproto.sh",
+      "hash": "sha256:71c507f05a51e72bac5aa25515602e39c45cb679d27eef93e68982fbf69c9d7f"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/recommendationservice/recommendation_server.py",
+      "hash": "sha256:15c411c2430cc975f6baa55da197821c61eaa39769e07fdbc23e56f202a3448a"
+    }
+  ],
+  "build-and-deploy.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/renovate.json5",
+      "hash": "sha256:9eeddeca7f90a6dd40887abf53e1f3671a0b9019fee271ae847a59893d6d88a8"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-main.yaml",
+      "hash": "sha256:2447ce2be41eb5baa59ca56b943d391219c507a2a4f5df45e3c65bf0f3d87296"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/cleanup.yaml",
+      "hash": "sha256:7349bbe18c1ea5b3fcfdc37b845c556d02ef86b07fa6444a78abeb68ad035f6b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/helm-chart-ci.yaml",
+      "hash": "sha256:ab6ab5d32ae5709840c4e24d1d3f91d24dc177381835f1ddd862eaa48154f4ba"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/kubevious-manifests-ci.yaml",
+      "hash": "sha256:895ab91809619c119b53e361c2327cc7ef1c9f395b235f526ed61fc31cdaae62"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/kustomize-build-ci.yaml",
+      "hash": "sha256:d1f262c0b7942e7385228869600f01a013c0a2bd4144582e1687dce12c4612a6"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/make-release.yaml",
+      "hash": "sha256:8c54ac5f660c249449df618d42e9928d114ef1d234eb8ee0b70b3f371d6b4c7f"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/terraform-validate-ci.yaml",
+      "hash": "sha256:701b945a987dc2273c003cf6a92fe9da52441b8b6b527a16da37ff92c7fc2689"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "cloudbuild.yaml",
+      "hash": "sha256:4665fc0d5b3658672d7f58722e2acc529239dd3f51fa54eb98335241dac4a4b7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/Chart.yaml",
+      "hash": "sha256:a63143a1f7b90667ced4163db57e8d81d5d66c5a9437982d4a700573090543e4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/values.yaml",
+      "hash": "sha256:4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "skaffold.yaml",
+      "hash": "sha256:04ce2acc42fdcdc3378fdeda1e9a5769a307663e8d22306c1eb5d081c6627b08"
+    }
+  ],
+  "changelog.md": [],
+  "components/adservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/adservice.yaml",
+      "hash": "sha256:0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/Dockerfile",
+      "hash": "sha256:0e02eefa46d4b34275c1896c1355b705de47a3dee029185e554159615271377e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/build.gradle",
+      "hash": "sha256:3373515fc964de62a1e70253fd71d6a3ccb0575efb858802e78ea32de8f42825"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/src/main/java/hipstershop/AdService.java",
+      "hash": "sha256:1123688864c953494dd2625abcd8123c0ce7c7c5a233a1676e2d901f80b6be50"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    }
+  ],
+  "components/cartservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/Dockerfile",
+      "hash": "sha256:2b79faa2ddc46ef1c4f1e480385991f1b1d10a7073119c9757b8dccfab6b9ceb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/Startup.cs",
+      "hash": "sha256:84096b280c9435b2be1c19eb691556930199731a8cace52d517c1a3aeecac4ad"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "hash": "sha256:35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/SpannerCartStore.cs",
+      "hash": "sha256:271fa47f361153564f9d68c2f68eddf2c4e9b342418c2c160a7d7c8b16a90187"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/services/CartService.cs",
+      "hash": "sha256:6a65fa637f6c73f3e2224a3619f1853fa7fe4f7e30c9ba0425305090d9bc49bf"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/tests/CartServiceTests.cs",
+      "hash": "sha256:ecb2cd1aa4e198b05ecd544192996cafecab6dc19ad25ed281860ec504d2994f"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/memorystore.tf",
+      "hash": "sha256:decec1f348223846717bc6c105217cab51027bb06f7119eb114d2933075eca20"
+    }
+  ],
+  "components/checkoutservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/Dockerfile",
+      "hash": "sha256:69e476abfa51dcc0bf2245e727d8050fcdb3dad610814ed5431b135773d30ff8"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/money/money_test.go",
+      "hash": "sha256:a975381b0fec7a2a83f8ec83730157f91958de7577f03a1675300d015f027055"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    }
+  ],
+  "components/currencyservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/currencyservice.yaml",
+      "hash": "sha256:9719c00aa72236b8a72100f937719df1ef80f3c705894e8d6a2ac01acaec1382"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/Dockerfile",
+      "hash": "sha256:35af749cd183bbaca890fc5e3293430e389ce14f613be6208aa60f22f9d1284a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/data/currency_conversion.json",
+      "hash": "sha256:19a38bb8616729b4562c0319a7d2e4f4d99cc2eddf2e56fab7006c6e46f5c23e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/server.js",
+      "hash": "sha256:9fc26f5a1f41ad2f4e6b830b09a5cdfdb9b08a866d5264c9cb82e5f648ff1d0e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    }
+  ],
+  "components/emailservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/emailservice.yaml",
+      "hash": "sha256:04a83d1dfe64bf3655a0d712dd0d6cf6d11aa1a67d8474a09b3eeeb2926d0021"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/Dockerfile",
+      "hash": "sha256:210978a1c6e3bb24468a78a4274fa914d112dd6eda0d7af259277fc481344c98"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/email_server.py",
+      "hash": "sha256:942ad730bdc04007c84b7cda038b58b68498f344d8233a0384a40991ccd574f4"
+    }
+  ],
+  "components/frontend.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/Dockerfile",
+      "hash": "sha256:8e2fa2fde5a56da6aa99216b1f6ba674599aa752e00764be4103a7222754b123"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/go.mod",
+      "hash": "sha256:e77e0143520282bea8b3fd4f7536cf572e72999be274bdefec8f7010045d60f5"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/validator/validator.go",
+      "hash": "sha256:4da50e57896cfce18fd9beb718aa0770c685fb8efae7848c23e6de3b21f7c371"
+    }
+  ],
+  "components/loadgenerator.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/loadgenerator.yaml",
+      "hash": "sha256:920609df411b87c788490afea2796ffe92db6200f6d67eee21139b053f9a034b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "skaffold.yaml",
+      "hash": "sha256:04ce2acc42fdcdc3378fdeda1e9a5769a307663e8d22306c1eb5d081c6627b08"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/loadgenerator/Dockerfile",
+      "hash": "sha256:6dc8d039394a6f9e48c9ffe6c06e4531de085e48f1b29673f1ae4b084efd8e9c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/loadgenerator/locustfile.py",
+      "hash": "sha256:476beb8b4e8ab5fe46d511515cd915b27ef3c7e1d818d482c2301ac2813dd9f3"
+    }
+  ],
+  "components/paymentservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/paymentservice.yaml",
+      "hash": "sha256:8499a5f215e74ea0fa12cc37ff77b74aca55d14a59a8ae69a55fd7011174205f"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/Dockerfile",
+      "hash": "sha256:38b65f90adb4017a98f223f68cc7ae386bb13a0f768dc0c0c7aac883c2b625a7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/charge.js",
+      "hash": "sha256:c6b075b07c784844d7c95a7f29a2055aeb6266eac05643ebe8432a4387258bf4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/index.js",
+      "hash": "sha256:adb24a1dbab9db84c365fd6cb677f6ff6c97412b7a9400b2235e963c366627c7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/server.js",
+      "hash": "sha256:5a343b700277f070977293f9dc5ff359405b8a8979478abaa957c60ca95a204d"
+    }
+  ],
+  "components/productcatalogservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/productcatalogservice.yaml",
+      "hash": "sha256:a2d7d1eb5923b54ca37cfbe0a65da8c8ea10aad2d1cab24274b5cd64a96488d9"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/Dockerfile",
+      "hash": "sha256:87aa3ad2cdf792fa246425a0cadf4fa8f02fdb7ab4224c628a0c908b631f8d35"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/catalog_loader.go",
+      "hash": "sha256:c37a169b74faf6be29f1ae9999ea2a22daf8f2d7dd676b4706459b36cf95a4a4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/product_catalog.go",
+      "hash": "sha256:045a50900ba49382d920c644a6bee04c6372073761b2867ecf202428ce0c6545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/products.json",
+      "hash": "sha256:766cd816fb1721ec0ce8d9261214fb5e10f6b89ce70600e2d20f149c7b5afffa"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/server.go",
+      "hash": "sha256:2d52d47db2a00c743470b94b1f7b970b190e9d45f9e4b76d0a345f5d00272b5a"
+    }
+  ],
+  "components/recommendationservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/recommendationservice.yaml",
+      "hash": "sha256:ecdf5496ecd9b4543b6aaced38287be7ab1a019e3cb3e929a982c1dc9aa2179a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/recommendationservice/Dockerfile",
+      "hash": "sha256:792d11800044f9f9121719a80353b434f464e6165aecf06f2032d47f33af94ec"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/recommendationservice/recommendation_server.py",
+      "hash": "sha256:15c411c2430cc975f6baa55da197821c61eaa39769e07fdbc23e56f202a3448a"
+    }
+  ],
+  "components/shippingservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/shippingservice.yaml",
+      "hash": "sha256:b10de1eab50accc163cd80b07fad8311aacb5ff6a0c0113c1ef770d3b7a418e2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "release/kubernetes-manifests.yaml",
+      "hash": "sha256:ae3c20181c051048e6a5cae51fa530681affa4043ba60ae95d4f39e1262f2744"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/Dockerfile",
+      "hash": "sha256:611e9b0d2678852f26d2fa7b206c73863ea17a04941ff296c030cadfc79b9b50"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/main.go",
+      "hash": "sha256:397fdae43e9734e5392ea491b13357a67144beb4821c9d022c8b02eefc1cbccc"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/quote.go",
+      "hash": "sha256:83cbbd8e32e3f572381e67858553a66ad2adcfdd336f2c74512d4b4b9306f467"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/tracker.go",
+      "hash": "sha256:b77ef10bda79f27c2a4d0011cf51ba7a50a511db9084368009128142131a48af"
+    }
+  ],
+  "components/shoppingassistantservice.md": [
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/README.md",
+      "hash": "sha256:017a3886efb62e74158960480ca18b92d4a381feb08a292e968cbdb42745a0c4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/kustomization.yaml",
+      "hash": "sha256:f1ff7e22a599f82f838bfcf81205f8d1cf740df3d8704fa5b1962bb5ffc9d9e2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/scripts/1_deploy_alloydb_infra.sh",
+      "hash": "sha256:ff86748375cf3b21d1f5310833b3516c8b82ee0594eb774cf4da9e7eeafeaed9"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/shoppingassistantservice.yaml",
+      "hash": "sha256:181ffc9457727462f5320a48e3810fb1631e22fc46d745821e2ed17f4f7b1ceb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "skaffold.yaml",
+      "hash": "sha256:04ce2acc42fdcdc3378fdeda1e9a5769a307663e8d22306c1eb5d081c6627b08"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/Dockerfile",
+      "hash": "sha256:a98d38990ea8622ccf726c512c0cf3ffb3a70bd8202f8634b03515ce806e817c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "hash": "sha256:22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    }
+  ],
+  "data/cart-store.md": [
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/src/main/java/hipstershop/AdService.java",
+      "hash": "sha256:1123688864c953494dd2625abcd8123c0ce7c7c5a233a1676e2d901f80b6be50"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/Startup.cs",
+      "hash": "sha256:84096b280c9435b2be1c19eb691556930199731a8cace52d517c1a3aeecac4ad"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "hash": "sha256:35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/SpannerCartStore.cs",
+      "hash": "sha256:271fa47f361153564f9d68c2f68eddf2c4e9b342418c2c160a7d7c8b16a90187"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/data/currency_conversion.json",
+      "hash": "sha256:19a38bb8616729b4562c0319a7d2e4f4d99cc2eddf2e56fab7006c6e46f5c23e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/products.json",
+      "hash": "sha256:766cd816fb1721ec0ce8d9261214fb5e10f6b89ce70600e2d20f149c7b5afffa"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/memorystore.tf",
+      "hash": "sha256:decec1f348223846717bc6c105217cab51027bb06f7119eb114d2933075eca20"
+    }
+  ],
+  "decisions.md": [
+    {
+      "source": "microservices-demo",
+      "path": "docs/product-requirements.md",
+      "hash": "sha256:2876a577a78d4b93f8ef4cc85c90fac103f8d4e9f3c10aab0d225fabce06181d"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/purpose.md",
+      "hash": "sha256:9def55b9b50685b06c1b8d094058f5b967a22c14a65dad9d23299c612581149e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    }
+  ],
+  "development.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".editorconfig",
+      "hash": "sha256:208e1c1ace14cfcefb382314ad874ba53f41f9d4ddd04600bb0391b1fd67a715"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/CONTRIBUTING.md",
+      "hash": "sha256:499bf43cfa4bfb17fffb6e33bfa393d93deb5c7b09e990f1fbc088384f34f728"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/header-checker-lint.yml",
+      "hash": "sha256:6fffe02ae13ff0dc2fe60b5ff5aaa839b6670d4692df3f2deba42f9c151c6c2d"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/pull_request_template.md",
+      "hash": "sha256:f824f1476db71b280e570c173fdf3ad7f3fd488729b102d0cff3b918db1814f6"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-pr.yaml",
+      "hash": "sha256:fa4529f560ee87b5cf8b0a3c4b074c62afb2574e2c7bad938218595a6ac13436"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/adding-new-microservice.md",
+      "hash": "sha256:2beb9e9b8b0e858333cc6d968b23f2d97a9577b5c916b7cda05a0ec8a857f5e1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/product-requirements.md",
+      "hash": "sha256:2876a577a78d4b93f8ef4cc85c90fac103f8d4e9f3c10aab0d225fabce06181d"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/purpose.md",
+      "hash": "sha256:9def55b9b50685b06c1b8d094058f5b967a22c14a65dad9d23299c612581149e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/genproto.sh",
+      "hash": "sha256:167aeb0ea7f5abffeeed2f202d6065c8689e20a3454285e18ddfc19b6c88c5c7"
+    }
+  ],
+  "glossary.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/product-requirements.md",
+      "hash": "sha256:2876a577a78d4b93f8ef4cc85c90fac103f8d4e9f3c10aab0d225fabce06181d"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/values.yaml",
+      "hash": "sha256:4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/cymbal-branding/README.md",
+      "hash": "sha256:0a7e566ab9e9eb37e425db7872c5d1f588ff3dd8bbfb01002c8b25cac4deb5fb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/network-policies/README.md",
+      "hash": "sha256:d9af7d6ed0d63c7dc357171fff2e2509a3dddcd0db91df302c70d4fcfbedd9d7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/README.md",
+      "hash": "sha256:9844fb076700b9498a4823cbd4a9eb8ad2dd32fbcb0f9faa4d0fea5b582ad231"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/loadgenerator/locustfile.py",
+      "hash": "sha256:476beb8b4e8ab5fe46d511515cd915b27ef3c7e1d818d482c2301ac2813dd9f3"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "hash": "sha256:22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/main.tf",
+      "hash": "sha256:ee6c0ee3c4172ab72815ae376a5349a8ce497cc93c8224ca4693fbd72fdc588e"
+    }
+  ],
+  "index.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/CODEOWNERS",
+      "hash": "sha256:62e7705753357dbe6889e16017c8f36535c7473cd04d5ea96a6ff38ca63b0fed"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "LICENSE",
+      "hash": "sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/Chart.yaml",
+      "hash": "sha256:a63143a1f7b90667ced4163db57e8d81d5d66c5a9437982d4a700573090543e4"
+    }
+  ],
+  "infrastructure.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/release-cluster/README.md",
+      "hash": "sha256:70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-main.yaml",
+      "hash": "sha256:2447ce2be41eb5baa59ca56b943d391219c507a2a4f5df45e3c65bf0f3d87296"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/values.yaml",
+      "hash": "sha256:4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "istio-manifests/allow-egress-googleapis.yaml",
+      "hash": "sha256:4e3489bfc0bfc0551452f6140b497a06e841e6ee1f86f1324c81a1b72a7f0806"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/adservice.yaml",
+      "hash": "sha256:0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/loadgenerator.yaml",
+      "hash": "sha256:920609df411b87c788490afea2796ffe92db6200f6d67eee21139b053f9a034b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/non-public-frontend/README.md",
+      "hash": "sha256:f38c95e5746cd799b059786627c9f1d4159b049f91402f7593e67a0db4194256"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/README.md",
+      "hash": "sha256:9844fb076700b9498a4823cbd4a9eb8ad2dd32fbcb0f9faa4d0fea5b582ad231"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/frontend-gateway.yaml",
+      "hash": "sha256:e68361d8673d5fa69ace53fe5ec8fe06394b8ed556329d00c55474bca75b91df"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/main.tf",
+      "hash": "sha256:ee6c0ee3c4172ab72815ae376a5349a8ce497cc93c8224ca4693fbd72fdc588e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/memorystore.tf",
+      "hash": "sha256:decec1f348223846717bc6c105217cab51027bb06f7119eb114d2933075eca20"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/variables.tf",
+      "hash": "sha256:5faade4c7e7840c7d33e2d532f6533cfcf14e294ee33a0218cda9e07cce2a946"
+    }
+  ],
+  "open-questions.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/CODEOWNERS",
+      "hash": "sha256:62e7705753357dbe6889e16017c8f36535c7473cd04d5ea96a6ff38ca63b0fed"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/release-cluster/README.md",
+      "hash": "sha256:70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/cartservice.yaml",
+      "hash": "sha256:e4ad956409551a90e7c2fc8065f285b65255e81bc15b7b722debf3a6ec761428"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/README.md",
+      "hash": "sha256:9844fb076700b9498a4823cbd4a9eb8ad2dd32fbcb0f9faa4d0fea5b582ad231"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "skaffold.yaml",
+      "hash": "sha256:04ce2acc42fdcdc3378fdeda1e9a5769a307663e8d22306c1eb5d081c6627b08"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "hash": "sha256:35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/SpannerCartStore.cs",
+      "hash": "sha256:271fa47f361153564f9d68c2f68eddf2c4e9b342418c2c160a7d7c8b16a90187"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/protos/Cart.proto",
+      "hash": "sha256:4063800d81cf560f9756cc16b66ec38b6b5f6f5898061ac34d714f573f7b9a42"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/server.js",
+      "hash": "sha256:9fc26f5a1f41ad2f4e6b830b09a5cdfdb9b08a866d5264c9cb82e5f648ff1d0e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/email_server.py",
+      "hash": "sha256:942ad730bdc04007c84b7cda038b58b68498f344d8233a0384a40991ccd574f4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/proto/demo.proto",
+      "hash": "sha256:850feb8b21f5e40adc72d86f85f0c978f460e7d6e0735994ea3dff08228ea57a"
+    }
+  ],
+  "operations.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/CODEOWNERS",
+      "hash": "sha256:62e7705753357dbe6889e16017c8f36535c7473cd04d5ea96a6ff38ca63b0fed"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/release-cluster/README.md",
+      "hash": "sha256:70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/cleanup.yaml",
+      "hash": "sha256:7349bbe18c1ea5b3fcfdc37b845c556d02ef86b07fa6444a78abeb68ad035f6b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/adservice.yaml",
+      "hash": "sha256:0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/currencyservice.yaml",
+      "hash": "sha256:9719c00aa72236b8a72100f937719df1ef80f3c705894e8d6a2ac01acaec1382"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/loadgenerator.yaml",
+      "hash": "sha256:920609df411b87c788490afea2796ffe92db6200f6d67eee21139b053f9a034b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/google-cloud-operations/README.md",
+      "hash": "sha256:192e69975d8a1694bc055d9de4f87233f1857cb3571cd0384176b11ecddc3416"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/google-cloud-operations/kustomization.yaml",
+      "hash": "sha256:fa7ba2cd068fc6d06946b24dbed9e2f0b4a01311e5d5294159f59068e9192a68"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/google-cloud-operations/otel-collector.yaml",
+      "hash": "sha256:c5c0490efd7ff7d21a60e4e26d5dabb2fbf77a60083cc1a7acabc9d416684ecb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/grpc/health/v1/health.proto",
+      "hash": "sha256:e3dcdb0521341163897c6b87b3c92dd559a44a7cb1330f8f3bbcc2b0027fdd67"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/src/main/resources/log4j2.xml",
+      "hash": "sha256:c7db1c4965adf5fe3e95fb0488cd7e6fdca93e88fca9d3acc85cd0def1757403"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/logger.py",
+      "hash": "sha256:658d49bcd5d3eee318bd7fc5085243d3ee37aa14077d97ad6bdfd4d924992a51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/charge.js",
+      "hash": "sha256:c6b075b07c784844d7c95a7f29a2055aeb6266eac05643ebe8432a4387258bf4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/server.go",
+      "hash": "sha256:2d52d47db2a00c743470b94b1f7b970b190e9d45f9e4b76d0a345f5d00272b5a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/main.go",
+      "hash": "sha256:397fdae43e9734e5392ea491b13357a67144beb4821c9d022c8b02eefc1cbccc"
+    }
+  ],
+  "overview.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/ci-main.yaml",
+      "hash": "sha256:2447ce2be41eb5baa59ca56b943d391219c507a2a4f5df45e3c65bf0f3d87296"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/deploy-pr.yaml",
+      "hash": "sha256:f809de9a18aa50d0c4e4e203f2218446b62341007bc7666eb14cb2bd3661a914"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/product-requirements.md",
+      "hash": "sha256:2876a577a78d4b93f8ef4cc85c90fac103f8d4e9f3c10aab0d225fabce06181d"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/purpose.md",
+      "hash": "sha256:9def55b9b50685b06c1b8d094058f5b967a22c14a65dad9d23299c612581149e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/releasing/README.md",
+      "hash": "sha256:7ef386f49ec00fdf3bcf3bcb51205e90dfbda05c9400229591a336f5f6dce764"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/README.md",
+      "hash": "sha256:3a2fe58ee70b555aa67a337c22de62b730f8fe5edf9512d77bd1daaad4b71c05"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/README.md",
+      "hash": "sha256:017a3886efb62e74158960480ca18b92d4a381feb08a292e968cbdb42745a0c4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/adservice/src/main/java/hipstershop/AdService.java",
+      "hash": "sha256:1123688864c953494dd2625abcd8123c0ce7c7c5a233a1676e2d901f80b6be50"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/currencyservice/server.js",
+      "hash": "sha256:9fc26f5a1f41ad2f4e6b830b09a5cdfdb9b08a866d5264c9cb82e5f648ff1d0e"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/email_server.py",
+      "hash": "sha256:942ad730bdc04007c84b7cda038b58b68498f344d8233a0384a40991ccd574f4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/paymentservice/charge.js",
+      "hash": "sha256:c6b075b07c784844d7c95a7f29a2055aeb6266eac05643ebe8432a4387258bf4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/product_catalog.go",
+      "hash": "sha256:045a50900ba49382d920c644a6bee04c6372073761b2867ecf202428ce0c6545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/productcatalogservice/products.json",
+      "hash": "sha256:766cd816fb1721ec0ce8d9261214fb5e10f6b89ce70600e2d20f149c7b5afffa"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/recommendationservice/recommendation_server.py",
+      "hash": "sha256:15c411c2430cc975f6baa55da197821c61eaa39769e07fdbc23e56f202a3448a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shippingservice/quote.go",
+      "hash": "sha256:83cbbd8e32e3f572381e67858553a66ad2adcfdd336f2c74512d4b4b9306f467"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "hash": "sha256:22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    }
+  ],
+  "platforms.md": [
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/values.yaml",
+      "hash": "sha256:4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/kustomization.yaml",
+      "hash": "sha256:56c411ecbc6e567c6c33913b9bc16f2667c9d5374dad0c7070015940a52e1974"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/google-cloud-operations/README.md",
+      "hash": "sha256:192e69975d8a1694bc055d9de4f87233f1857cb3571cd0384176b11ecddc3416"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/service-mesh-istio/README.md",
+      "hash": "sha256:9844fb076700b9498a4823cbd4a9eb8ad2dd32fbcb0f9faa4d0fea5b582ad231"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/Startup.cs",
+      "hash": "sha256:84096b280c9435b2be1c19eb691556930199731a8cace52d517c1a3aeecac4ad"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "hash": "sha256:35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/genproto.sh",
+      "hash": "sha256:167aeb0ea7f5abffeeed2f202d6065c8689e20a3454285e18ddfc19b6c88c5c7"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "hash": "sha256:22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "terraform/main.tf",
+      "hash": "sha256:ee6c0ee3c4172ab72815ae376a5349a8ce497cc93c8224ca4693fbd72fdc588e"
+    }
+  ],
+  "security.md": [
+    {
+      "source": "microservices-demo",
+      "path": ".github/SECURITY.md",
+      "hash": "sha256:f045875316dad6eeb3056355a05590e65d6d05ba9d000c03d096f4a70bff7fb2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/release-cluster/README.md",
+      "hash": "sha256:70b2fa0e92303a5bd5af39096686fdf7114e484e0b8afa928adffafe8ae0d37c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": ".github/workflows/make-release.yaml",
+      "hash": "sha256:8c54ac5f660c249449df618d42e9928d114ef1d234eb8ee0b70b3f371d6b4c7f"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "README.md",
+      "hash": "sha256:bc00f3b549458838242287afe42df006e54602dac3f7b90c5fd1c5e5432cbe8c"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "docs/development-guide.md",
+      "hash": "sha256:a406bd56ed8e743175c257418a301abc2f38af55a5cdc17434ef538ec90826a1"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "helm-chart/values.yaml",
+      "hash": "sha256:4cc974ac64ec7fb513a6081e267d91448bd76a236e0b4cf75e1510597034f745"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/adservice.yaml",
+      "hash": "sha256:0ade8f5abc5edd0ee25d4e7cc423c9728fd3577b266ebd0ba09f9c725c16fb82"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/checkoutservice.yaml",
+      "hash": "sha256:84441514b468118abfcef95d5042e956db3ebce2f41ec8d3a0118d8950be0f9b"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kubernetes-manifests/frontend.yaml",
+      "hash": "sha256:3f74f35588c80760a25fda936d5d008fec4bd08b80282f66b4eae8e42f453e26"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/network-policies/network-policy-deny-all.yaml",
+      "hash": "sha256:b652eb906e44e1f1528744dec34cc0548403e7bef2b35ada93b289baedfe4457"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "kustomize/components/shopping-assistant/shoppingassistantservice.yaml",
+      "hash": "sha256:181ffc9457727462f5320a48e3810fb1631e22fc46d745821e2ed17f4f7b1ceb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "protos/demo.proto",
+      "hash": "sha256:b1f2fa42c0a9305211bf51fba7d8b5832cd3defd7b8855c327ebd5b1f0f86884"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/Dockerfile",
+      "hash": "sha256:2b79faa2ddc46ef1c4f1e480385991f1b1d10a7073119c9757b8dccfab6b9ceb"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/AlloyDBCartStore.cs",
+      "hash": "sha256:35101d96d55d784904a9647fa57b53cffe7a169b6dbd2f233dfe3eeacc4066f2"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/cartservice/src/cartstore/SpannerCartStore.cs",
+      "hash": "sha256:271fa47f361153564f9d68c2f68eddf2c4e9b342418c2c160a7d7c8b16a90187"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/Dockerfile",
+      "hash": "sha256:69e476abfa51dcc0bf2245e727d8050fcdb3dad610814ed5431b135773d30ff8"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/checkoutservice/main.go",
+      "hash": "sha256:332ba3030a15489d6acb6aa4b7b74d37a2f90a6ed313d5b7738b245e56f38645"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/emailservice/email_server.py",
+      "hash": "sha256:942ad730bdc04007c84b7cda038b58b68498f344d8233a0384a40991ccd574f4"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/handlers.go",
+      "hash": "sha256:eb52a7173055e3a838587f706feab54c75fd519a2922c71d6504d1d03158fd51"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/main.go",
+      "hash": "sha256:b3a1476945d381773b5d3359ec894592af28e7657db2d172b4f86f03e28b4545"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/frontend/middleware.go",
+      "hash": "sha256:f10cefaad03d8538a6b5ffce6089ca47b89a5ad9e1643bfa688a06763e3535be"
+    },
+    {
+      "source": "microservices-demo",
+      "path": "src/shoppingassistantservice/shoppingassistantservice.py",
+      "hash": "sha256:22d96c7c43c3f3dd51cb97a973eaa3d28bee7ff60345b5882bcf76d55c55fd4a"
+    }
+  ],
+  "sources.md": []
+}

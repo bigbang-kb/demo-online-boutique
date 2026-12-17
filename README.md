@@ -1,8 +1,8 @@
 # bigbang demo: Online Boutique
 
-**A knowledge base and an AI assistant that [bigbang](https://github.com/bigbang-kb/bigbang) generated from one public repository, published as generated, without edits by hand.**
+**A knowledge base and an AI assistant that [bigbang](https://github.com/bigbang-kb/bigbang) generated from one public repository. The knowledge base pages are exactly as bigbang wrote them.**
 
-The project is [Online Boutique](https://github.com/GoogleCloudPlatform/microservices-demo): a demo web shop built from 12 microservices in Go, C#, Node.js, Python and Java that talk over gRPC and run on Kubernetes. bigbang read it at commit [`d2e4dbd`](https://github.com/GoogleCloudPlatform/microservices-demo/tree/d2e4dbdd50def1eb3afd8a73e0900628fd95fa53) and wrote everything in this repo from a 14-line `T0.yaml`.
+The project is [Online Boutique](https://github.com/GoogleCloudPlatform/microservices-demo): a demo web shop built from 12 microservices in Go, C#, Node.js, Python and Java that talk over gRPC and run on Kubernetes. bigbang read it at commit [`d2e4dbd`](https://github.com/GoogleCloudPlatform/microservices-demo/tree/d2e4dbdd50def1eb3afd8a73e0900628fd95fa53) and wrote the knowledge base and the assistant from a 14-line `T0.yaml`. Two small things were changed by hand afterwards: the assistant's description was shortened, and the schema link in the T0 now points to GitHub.
 
 > This repo is not affiliated with or endorsed by Google. See [Attribution](#attribution).
 
